@@ -1,2 +1,5 @@
-# Stars-huan
-GitHub Stars profile: Huan Li (@huan)
+# Huan Li
+
+![ Huan Li ](https://github.com/huan.png?size=200)
+
+GitHub profile: https://github.com/huan
