@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-bun-developer-runtime",
+  "iv": "x_GEFFhJPetzUGTI",
+  "authTag": "wEAW4oL1ll-iCSVjskeTYQ",
+  "ciphertext": "50inoRt3JRGdYL0ddgPHcVJLIq7eqS6Df9x56JCmSzThkSV7DafyO3sVw2UvVrJAgdmC_6jt06hQsKFNN3nMzycFeJVGsohM49JkgZmPaNvc7sHyKY7qGNedX6ghAilABV3rkxRjrZuQcdJ86Kf5Xm83v2MkmrSGsGZ83Cmn7wxKRVQTWUZklko5ApZoXKJGae58IXouBFCM_SAGPAkVJzjgpj9OWYHVe3F_hjpW6xoi0J-1lFLsrxLolm7lm6r0ZPW_aC-Yw10kGZvSPqObkSt9vqN_YUN9OSfCzcxmYzVfBM2Ik3TPzQSjANot_p0fOxdibcnRgR_gbQpe__8URqI43ibwvIrg2NepSfTKV5yQqM9bZ8gJwGlImWleL55O2rq3swYvqe1O1Ws3PW3f49X1x0DUxt_TgJqgTbBkY8OfIDZj1XH6cw0h0JC7bjmZVr3jB-Is2C7ZyuZpSETjEvN_wtYErI6L08psim3ZtjyM4Wrf6_Z-L5Yv1Y88cHsfNp7dX-zvrfcxMGiQoym1QlaKAJo_Ay2xHhS-Oz5PRTtL6N8vBkTs-YteNGS9UAAqBeQ0n0RUL8c3NI73tcjSNlerODCBhMIluGRXRpbNTCgHLY1B4zyCDh6TD62L_M3KAvaKM2G530wzjkrflZJ5d864D1V9nNpiIbL2UzzHT62t9eZeY-krYA0tCEnvmCw027q51UMbpKyhaKQTc4oOfFA9B_-iWkslWpHXBc1ezRC6NqSy1YNqDtYIDt6pGWdk6Q",
+  "encryptedAt": "2026-12-11T05:27:27.099Z"
+}
