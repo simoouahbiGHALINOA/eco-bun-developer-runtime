@@ -1,5 +1,5 @@
 {
-  "name": "eco-bun-developer-runtime",
+  "name": "@eco/bun-developer-runtime",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
